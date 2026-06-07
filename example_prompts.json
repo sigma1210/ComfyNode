@@ -1,0 +1,10 @@
+[
+  {
+    "prompt": "a cinematic portrait in soft window light",
+    "filepath": "/path/to/output/image_001.png"
+  },
+  {
+    "prompt": "a misty forest at sunrise",
+    "filepath": "/path/to/output/image_002.png"
+  }
+]
